@@ -1,5 +1,6 @@
 # Kompilate und mitgebrachte Fremd-Bibliotheken nicht versionieren
-book/21CenturyC/**/libs/gsl-1.16/
+book/21CenturyC/**/libs/
+book/21CenturyC/examples/21st_century_examples/
 book/21CenturyC/1/erf/erf
 book/21CenturyC/1/gdb/stddev/stddev
 book/21CenturyC/1/gsl/gsl_erf/gsl_erf
